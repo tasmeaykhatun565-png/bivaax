@@ -1,0 +1,8 @@
+{
+  "name": "Bivaax Trading Terminal",
+  "description": "Bivaax is a high-performance trading platform offering advanced market insights, dynamic range trading, and copy trading features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

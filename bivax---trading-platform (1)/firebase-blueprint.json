@@ -1,0 +1,40 @@
+{
+  "entities": {
+    "user": {
+      "title": "User",
+      "description": "User profile information",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "display_name": { "type": "string" },
+        "real_balance": { "type": "number" },
+        "demo_balance": { "type": "number" }
+      },
+      "required": ["uid", "email"]
+    },
+    "trade": {
+      "title": "Trade",
+      "description": "Trading transaction",
+      "type": "object",
+      "properties": {
+        "user_id": { "type": "string" },
+        "market_id": { "type": "string" },
+        "amount": { "type": "number" },
+        "status": { "type": "string" },
+        "created_at": { "type": "number", "format": "timestamp" }
+      },
+      "required": ["user_id", "market_id", "amount", "status"]
+    }
+  },
+  "firestore": {
+    "users/{uid}": {
+      "schema": { "$ref": "user" },
+      "description": "User documents"
+    },
+    "trades/{tradeId}": {
+      "schema": { "$ref": "trade" },
+      "description": "Trade documents"
+    }
+  }
+}
